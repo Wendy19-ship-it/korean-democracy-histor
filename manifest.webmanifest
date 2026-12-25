@@ -1,0 +1,17 @@
+{
+  "name": "韩国民主化史·每日一课",
+  "short_name": "韩国民主史",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f2eb",
+  "theme_color": "#203b35",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
